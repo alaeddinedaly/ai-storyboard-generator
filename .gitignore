@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Models (too large for GitHub)
+models/sdxl-turbo/
+models/weights/shot_classifier_best.pth
+*.safetensors
+*.pth
+*.ckpt
+*.bin
+
+# LoRA weights
+models/loras/*/
+
+# Generated outputs
+outputs/
+temp_outputs/
+
+# Data
+data/characters/*/
+*.jpg
+*.png
+*.jpeg
+!docs/*.png
+!docs/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Downloads
+*.whl
